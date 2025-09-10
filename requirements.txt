@@ -1,0 +1,9 @@
+pandas
+dask
+pyspark
+tensorflow
+mlflow
+streamlit
+datasets
+kaggle
+pyngrok
